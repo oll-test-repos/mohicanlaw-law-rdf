@@ -11,6 +11,7 @@
       "colls_changes": {
         "2026": "Element added"
       },
+      "title": "Tribal Council Ordinance and By-Law Resolutions.",
       "ptag": "collection"
     },
     {
@@ -24,6 +25,7 @@
         "Stockbridge-Munsee Tribal Council Res. No. 016-26": "Element added"
       },
       "colls_changes": {},
+      "title": "2026 Council Resolutions",
       "ptag": "collection"
     },
     {
@@ -37,7 +39,8 @@
       "url": "/us/nsn/mohican/council/resolutions/2026/016-26",
       "doc_mpath": "Stockbridge-Munsee Tribal Council Res. No. 016-26|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/resolutions|2026|",
-      "reason": null
+      "reason": null,
+      "title": "Resolution No. 016-26"
     }
   ],
   "publication_name": "publication/2025-12-09",

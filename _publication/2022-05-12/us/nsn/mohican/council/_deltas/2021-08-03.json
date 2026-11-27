@@ -11,7 +11,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Chapter ENV.01 \u2014 Fish And Wildlife Ordinance"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -24,7 +25,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01.01",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.01|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.01.01 \u2014 Tribal Council Purpose And Findings"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -37,7 +39,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01.03",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.03|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.01.03 \u2014 Definitions"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -50,7 +53,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01.08",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.08|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.01.08 \u2014 License, Permits, And Harvest Tags (Enrolled Member And Minor-Aged Direct Descendent)"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -63,7 +67,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01.09",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.09|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.01.09 \u2014 Permittee Hunting Permits And Fees"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -76,7 +81,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01.10",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.10|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.01.10 \u2014 Deer Hunting Regulations"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -89,7 +95,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01.12",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.12|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.01.12 \u2014 Hunting Regulations \u2013 In General"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -102,7 +109,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01.13",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.13|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.01.13 \u2014 Bear Hunting Regulations"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -115,7 +123,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01.14",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.14|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.01.14 \u2014 Turkey Hunting Regulations"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -128,7 +137,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01.15",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.15|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.01.15 \u2014 Small Game, Migratory Bird And Grouse Regulations"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -141,7 +151,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01.17",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.17|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.01.17 \u2014 Hunting Infractions"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -154,7 +165,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01.18",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.18|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.01.18 \u2014 Mandatory Registration / Wildlife Count"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -167,7 +179,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01.19",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.19|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.01.19 \u2014 Fishing Regulations"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -180,7 +193,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01.21",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.21|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.01.21 \u2014 Fishing Infractions"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -193,7 +207,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01.22",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.22|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.01.22 \u2014 Fur-Bearing Animals And Trapping Regulations"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -206,7 +221,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01.24",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.24|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.01.24 \u2014 Trapping Infractions"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -219,7 +235,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01.25",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.25|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.01.25 \u2014 Motor Vehicles"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -232,7 +249,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01.26",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.26|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.01.26 \u2014 Motor Vehicle And Transportation Related Infractions"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -245,7 +263,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01.27",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.27|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.01.27 \u2014 Protected Species"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -258,7 +277,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.01.29",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.29|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.01.29 \u2014 Enforcement"
     },
     {
       "statuses": [
@@ -271,6 +291,7 @@
         "Stockbridge-Munsee Tribal Council Res. No. 042-21": "Element added"
       },
       "colls_changes": {},
+      "title": "2021 Council Resolutions",
       "ptag": "collection"
     },
     {
@@ -285,7 +306,8 @@
       "url": "/us/nsn/mohican/council/resolutions/2021/042-21",
       "doc_mpath": "Stockbridge-Munsee Tribal Council Res. No. 042-21|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/resolutions|2021|",
-      "reason": null
+      "reason": null,
+      "title": "Resolution No. 042-21 \u2014 Fish and Wildlife"
     }
   ],
   "publication_name": "publication/2022-05-12",

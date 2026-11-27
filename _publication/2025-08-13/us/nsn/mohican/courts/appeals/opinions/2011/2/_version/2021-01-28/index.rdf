@@ -30,42 +30,42 @@ Decision
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2011/2</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2011/2#analysis">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Analysis</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2011 SMTCA 2|analysis|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2011/2#analysis</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2011/2#background">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Background</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2011 SMTCA 2|background|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2011/2#background</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2011/2#court-of-appeals-panel-jurisdiction">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Court of Appeals Panel Jurisdiction</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2011 SMTCA 2|court-of-appeals-panel-jurisdiction|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2011/2#court-of-appeals-panel-jurisdiction</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2011/2#decision">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Decision</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2011 SMTCA 2|decision|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2011/2#decision</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2011/2#issue-presented-by-appellant">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Issue Presented by Appellant</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2011 SMTCA 2|issue-presented-by-appellant|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2011/2#issue-presented-by-appellant</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2011/2#judges-empanelled-to-court-of-appeals">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Judges Empanelled to Court of Appeals</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2011 SMTCA 2|judges-empanelled-to-court-of-appeals|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>

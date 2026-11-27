@@ -25,7 +25,7 @@ Opinion
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2012/2</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2012/2#opinion">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Opinion</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2012 SMTCA 2|opinion|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>

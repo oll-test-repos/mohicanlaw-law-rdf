@@ -2,10 +2,10 @@
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution">
     <dcterms:available rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-02-08</dcterms:available>
     <dcterms:creator xml:lang="en">Stockbridge-Munsee Community, Band of Mohican Indians</dcterms:creator>
-    <dcterms:hasFormat rdf:resource="https://law.mohican.com/us/nsn/mohican/council/constitution/us/nsn/mohican/council/constitution/adopted/const.pdf"/>
+    <dcterms:hasFormat rdf:resource="https://law.mohican.com/us/nsn/mohican/council/constitution/us/nsn/mohican/council/constitution/constitution/adopted/const.pdf"/>
     <dcterms:isVersionOf rdf:resource="https://law.mohican.com/_publication/2022-02-08/us/nsn/mohican/council/constitution"/>
-    <dcterms:references rdf:resource="https://law.mohican.com/us/nsn/mohican/council/constitution/us/nsn/mohican/council/constitution/amendments/amendment_I.pdf"/>
-    <dcterms:references rdf:resource="https://law.mohican.com/us/nsn/mohican/council/constitution/us/nsn/mohican/council/constitution/notices/election_notice_1995.pdf"/>
+    <dcterms:references rdf:resource="https://law.mohican.com/us/nsn/mohican/council/constitution/us/nsn/mohican/council/constitution/constitution/amendments/amendment_I.pdf"/>
+    <dcterms:references rdf:resource="https://law.mohican.com/us/nsn/mohican/council/constitution/us/nsn/mohican/council/constitution/constitution/notices/election_notice_1995.pdf"/>
     <dcterms:rights xml:lang="en">Public Domain</dcterms:rights>
     <dcterms:tableOfContents>
 CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY
@@ -28,266 +28,266 @@ BY LAWS OF THE STOCKBRIDGE MUNSEE COMMUNITY
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#bylaws">
-    <oll:cite xml:lang="en">bylaws</oll:cite>
+    <oll:cite xml:lang="en">BY LAWS OF THE STOCKBRIDGE MUNSEE COMMUNITY</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|bylaws|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#bylaws</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#bylaws/I">
-    <oll:cite xml:lang="en">ARTICLE I</oll:cite>
+    <oll:cite xml:lang="en">BY LAWS OF THE STOCKBRIDGE MUNSEE COMMUNITY, ARTICLE I</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|bylaws|I|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#bylaws/I</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#bylaws/I/1">
-    <oll:cite xml:lang="en">Section 1</oll:cite>
+    <oll:cite xml:lang="en">BY LAWS OF THE STOCKBRIDGE MUNSEE COMMUNITY, ARTICLE I, 1</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|bylaws|I|1|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#bylaws/I/1</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#bylaws/I/2">
-    <oll:cite xml:lang="en">Section 2</oll:cite>
+    <oll:cite xml:lang="en">BY LAWS OF THE STOCKBRIDGE MUNSEE COMMUNITY, ARTICLE I, 2</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|bylaws|I|2|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#bylaws/I/2</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#bylaws/I/3">
-    <oll:cite xml:lang="en">Section 3</oll:cite>
+    <oll:cite xml:lang="en">BY LAWS OF THE STOCKBRIDGE MUNSEE COMMUNITY, ARTICLE I, 3</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|bylaws|I|3|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#bylaws/I/3</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#bylaws/I/4">
-    <oll:cite xml:lang="en">Section 4</oll:cite>
+    <oll:cite xml:lang="en">BY LAWS OF THE STOCKBRIDGE MUNSEE COMMUNITY, ARTICLE I, 4</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|bylaws|I|4|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#bylaws/I/4</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#bylaws/I/5">
-    <oll:cite xml:lang="en">Section 5</oll:cite>
+    <oll:cite xml:lang="en">BY LAWS OF THE STOCKBRIDGE MUNSEE COMMUNITY, ARTICLE I, 5</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|bylaws|I|5|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#bylaws/I/5</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#bylaws/II">
-    <oll:cite xml:lang="en">ARTICLE II</oll:cite>
+    <oll:cite xml:lang="en">BY LAWS OF THE STOCKBRIDGE MUNSEE COMMUNITY, ARTICLE II</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|bylaws|II|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#bylaws/II</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#bylaws/III">
-    <oll:cite xml:lang="en">ARTICLE III</oll:cite>
+    <oll:cite xml:lang="en">BY LAWS OF THE STOCKBRIDGE MUNSEE COMMUNITY, ARTICLE III</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|bylaws|III|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#bylaws/III</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#bylaws/IV">
-    <oll:cite xml:lang="en">ARTICLE IV</oll:cite>
+    <oll:cite xml:lang="en">BY LAWS OF THE STOCKBRIDGE MUNSEE COMMUNITY, ARTICLE IV</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|bylaws|IV|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#bylaws/IV</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const">
-    <oll:cite xml:lang="en">const</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/I">
-    <oll:cite xml:lang="en">ARTICLE I</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE I</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|I|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/I</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/II">
-    <oll:cite xml:lang="en">ARTICLE II</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE II</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|II|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/II</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/III">
-    <oll:cite xml:lang="en">ARTICLE III</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE III</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|III|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/III</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/III/1">
-    <oll:cite xml:lang="en">Section 1</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE III, 1</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|III|1|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/III/1</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/III/2">
-    <oll:cite xml:lang="en">Section 2</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE III, 2</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|III|2|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/III/2</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/III/3">
-    <oll:cite xml:lang="en">Section 3</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE III, 3</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|III|3|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/III/3</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/III/4">
-    <oll:cite xml:lang="en">Section 4</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE III, 4</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|III|4|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/III/4</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/IV">
-    <oll:cite xml:lang="en">ARTICLE IV</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE IV</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|IV|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/IV</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/IV/1">
-    <oll:cite xml:lang="en">Section 1</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE IV, 1</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|IV|1|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/IV/1</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/IV/2">
-    <oll:cite xml:lang="en">Section 2</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE IV, 2</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|IV|2|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/IV/2</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/IV/3">
-    <oll:cite xml:lang="en">Section 3</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE IV, 3</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|IV|3|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/IV/3</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/IV/4">
-    <oll:cite xml:lang="en">Section 4</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE IV, 4</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|IV|4|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/IV/4</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/IV/5">
-    <oll:cite xml:lang="en">Section 5</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE IV, 5</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|IV|5|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/IV/5</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/IV/6">
-    <oll:cite xml:lang="en">Section 6</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE IV, 6</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|IV|6|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/IV/6</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/V">
-    <oll:cite xml:lang="en">ARTICLE V</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE V</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|V|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/V</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/V/1">
-    <oll:cite xml:lang="en">Section 1</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE V, 1</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|V|1|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/V/1</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/V/2">
-    <oll:cite xml:lang="en">Section 2</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE V, 2</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|V|2|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/V/2</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/V/3">
-    <oll:cite xml:lang="en">Section 3</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE V, 3</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|V|3|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/V/3</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/V/4">
-    <oll:cite xml:lang="en">Section 4</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE V, 4</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|V|4|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/V/4</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/VI">
-    <oll:cite xml:lang="en">ARTICLE VI</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE VI</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|VI|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/VI</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/VII">
-    <oll:cite xml:lang="en">ARTICLE VII</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE VII</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|VII|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/VII</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/VII/1">
-    <oll:cite xml:lang="en">Section 1</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE VII, 1</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|VII|1|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/VII/1</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/VII/2">
-    <oll:cite xml:lang="en">Section 2</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE VII, 2</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|VII|2|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/VII/2</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/VII/3">
-    <oll:cite xml:lang="en">Section 3</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE VII, 3</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|VII|3|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/VII/3</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/VII/4">
-    <oll:cite xml:lang="en">Section 4</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE VII, 4</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|VII|4|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/VII/4</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/VIII">
-    <oll:cite xml:lang="en">ARTICLE VIII</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, ARTICLE VIII</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|VIII|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/council/constitution#const/VIII</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-01-28/us/nsn/mohican/council/constitution#const/preamble">
-    <oll:cite xml:lang="en">preamble</oll:cite>
+    <oll:cite xml:lang="en">CONSTITUTION OF THE STOCKBRIDGE-MUNSEE COMMUNITY, PREAMBLE</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Constitution and By-laws|const|preamble|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>

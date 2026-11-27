@@ -11,7 +11,8 @@
       "url": "/us/nsn/mohican/council/code/ADM.01",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ADM|ADM.01|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Chapter ADM.01 \u2014 Procedures Ordinance"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -24,7 +25,8 @@
       "url": "/us/nsn/mohican/council/code/ADM.01.08",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ADM|ADM.01|ADM.01.08|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ADM.01.08 \u2014 Quorum, Location And Participation For Council Meetings"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Council Res. No. 032-21",
@@ -37,7 +39,8 @@
       "url": "/us/nsn/mohican/council/resolutions/2021/032-21",
       "doc_mpath": "Stockbridge-Munsee Tribal Council Res. No. 032-21|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/resolutions|2021|",
-      "reason": null
+      "reason": null,
+      "title": "Resolution No. 032-21 \u2014 Procedures"
     }
   ],
   "publication_name": "publication/2022-02-08",

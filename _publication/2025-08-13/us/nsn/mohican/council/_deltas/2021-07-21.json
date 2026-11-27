@@ -11,7 +11,8 @@
       "url": "/us/nsn/mohican/courts/appeals/opinions/2021/1",
       "doc_mpath": "2021 SMTCA 1|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/courts/appeals/opinions|2021|",
-      "reason": null
+      "reason": null,
+      "title": "2021 SMTCA 1 Aaron Miller vs. Thomas Gardner"
     },
     {
       "doc": "2021 SMTCA 2",
@@ -24,7 +25,8 @@
       "url": "/us/nsn/mohican/courts/appeals/opinions/2021/2",
       "doc_mpath": "2021 SMTCA 2|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/courts/appeals/opinions|2021|",
-      "reason": null
+      "reason": null,
+      "title": "2021 SMTCA 2 Michael G. Miller vs. Stockbridge-Munsee Community"
     }
   ],
   "publication_name": "publication/2025-08-13",

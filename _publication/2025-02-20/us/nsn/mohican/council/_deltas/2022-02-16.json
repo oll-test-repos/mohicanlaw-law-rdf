@@ -11,7 +11,8 @@
       "url": "/us/nsn/mohican/council/code/TCT.07",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|TCT|TCT.07|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Chapter TCT.07 \u2014 Change Of Name"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -24,7 +25,8 @@
       "url": "/us/nsn/mohican/council/code/TCT.07.01",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|TCT|TCT.07|TCT.07.01|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section TCT.07.01 \u2014 Authority"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -37,7 +39,8 @@
       "url": "/us/nsn/mohican/council/code/TCT.07.02",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|TCT|TCT.07|TCT.07.02|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section TCT.07.02 \u2014 Petition."
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -50,7 +53,8 @@
       "url": "/us/nsn/mohican/council/code/TCT.07.03",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|TCT|TCT.07|TCT.07.03|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section TCT.07.03 \u2014 Objections."
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -63,7 +67,8 @@
       "url": "/us/nsn/mohican/council/code/TCT.07.04",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|TCT|TCT.07|TCT.07.04|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section TCT.07.04 \u2014 Publication."
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -76,7 +81,8 @@
       "url": "/us/nsn/mohican/council/code/TCT.07.05",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|TCT|TCT.07|TCT.07.05|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section TCT.07.05 \u2014 Fees."
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -89,7 +95,8 @@
       "url": "/us/nsn/mohican/council/code/TCT.[07]",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|TCT|TCT.[07]|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Chapter TCT.[07] \u2014 Change Of Name"
     },
     {
       "statuses": [
@@ -102,6 +109,7 @@
         "Stockbridge-Munsee Tribal Council Res. No. 026-22": "Element added"
       },
       "colls_changes": {},
+      "title": "2022 Council Resolutions",
       "ptag": "collection"
     },
     {
@@ -116,7 +124,8 @@
       "url": "/us/nsn/mohican/council/resolutions/2022/026-22",
       "doc_mpath": "Stockbridge-Munsee Tribal Council Res. No. 026-22|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/resolutions|2022|",
-      "reason": null
+      "reason": null,
+      "title": "Resolution No. 026-22 \u2014 Change of Name"
     }
   ],
   "publication_name": "publication/2025-02-20",

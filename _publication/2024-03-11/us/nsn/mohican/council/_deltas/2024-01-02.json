@@ -11,7 +11,8 @@
       "url": "/us/nsn/mohican/council/code/TCT.06",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|TCT|TCT.06|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Chapter TCT.06 \u2014 Healing to Wellness Court Ordinance"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -24,7 +25,8 @@
       "url": "/us/nsn/mohican/council/code/TCT.06.06",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|TCT|TCT.06|TCT.06.06|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section TCT.06.06 \u2014 Healing to Wellness Court Program Elements"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -37,7 +39,8 @@
       "url": "/us/nsn/mohican/council/code/TCT.06.08",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|TCT|TCT.06|TCT.06.08|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section TCT.06.08 \u2014 Records And Communications"
     },
     {
       "statuses": [
@@ -50,6 +53,7 @@
         "Stockbridge-Munsee Tribal Council Res. No. 009-24": "Element added"
       },
       "colls_changes": {},
+      "title": "2024 Council Resolutions",
       "ptag": "collection"
     },
     {
@@ -64,7 +68,8 @@
       "url": "/us/nsn/mohican/council/resolutions/2024/009-24",
       "doc_mpath": "Stockbridge-Munsee Tribal Council Res. No. 009-24|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/resolutions|2024|",
-      "reason": null
+      "reason": null,
+      "title": "Resolution No. 009-24 \u2014 Healing to Wellness Court"
     }
   ],
   "publication_name": "publication/2024-03-11",

@@ -11,6 +11,7 @@
         "Stockbridge-Munsee Tribal Council Res. No. 021-21": "Element added"
       },
       "colls_changes": {},
+      "title": "2021 Council Resolutions",
       "ptag": "collection"
     },
     {
@@ -25,7 +26,8 @@
       "url": "/us/nsn/mohican/council/resolutions/2021/021-21",
       "doc_mpath": "Stockbridge-Munsee Tribal Council Res. No. 021-21|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/resolutions|2021|",
-      "reason": null
+      "reason": null,
+      "title": "Resolution No. 021-21"
     }
   ],
   "publication_name": "publication/2021-04-02",

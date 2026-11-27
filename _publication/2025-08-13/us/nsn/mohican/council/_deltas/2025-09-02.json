@@ -11,7 +11,8 @@
       "url": "/us/nsn/mohican/council/code/ADM.04",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ADM|ADM.04|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Chapter ADM.04 \u2014 Stockbridge-Munsee General Welfare Ordinance"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -24,7 +25,8 @@
       "url": "/us/nsn/mohican/council/code/ADM.04.01",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ADM|ADM.04|ADM.04.01|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ADM.04.01 \u2014 Enactment and Purpose."
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -37,7 +39,8 @@
       "url": "/us/nsn/mohican/council/code/ADM.04.02",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ADM|ADM.04|ADM.04.02|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ADM.04.02 \u2014 Definitions and Key Concepts."
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -50,7 +53,8 @@
       "url": "/us/nsn/mohican/council/code/ADM.04.03",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ADM|ADM.04|ADM.04.03|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ADM.04.03 \u2014 General Welfare Assistance."
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -63,7 +67,8 @@
       "url": "/us/nsn/mohican/council/code/ADM.04.04",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ADM|ADM.04|ADM.04.04|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ADM.04.04 \u2014 Administration of Programs."
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -76,7 +81,8 @@
       "url": "/us/nsn/mohican/council/code/ADM.04.05",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ADM|ADM.04|ADM.04.05|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ADM.04.05 \u2014 Use of Assistance."
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -89,7 +95,8 @@
       "url": "/us/nsn/mohican/council/code/ADM.04.06",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ADM|ADM.04|ADM.04.06|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ADM.04.06 \u2014 Assistance Payments."
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -102,7 +109,8 @@
       "url": "/us/nsn/mohican/council/code/ADM.04.07",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ADM|ADM.04|ADM.04.07|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ADM.04.07 \u2014 Means Testing, Privacy, Consultation."
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -115,7 +123,8 @@
       "url": "/us/nsn/mohican/council/code/ADM.04.08",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ADM|ADM.04|ADM.04.08|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ADM.04.08 \u2014 Forfeiture of Assistance."
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -128,7 +137,8 @@
       "url": "/us/nsn/mohican/council/code/ADM.04.09",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ADM|ADM.04|ADM.04.09|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ADM.04.09 \u2014 Limitations on Garnishment, Levy, Attachment."
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -141,7 +151,8 @@
       "url": "/us/nsn/mohican/council/code/ADM.04.10",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ADM|ADM.04|ADM.04.10|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ADM.04.10 \u2014 Miscellaneous."
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -154,7 +165,8 @@
       "url": "/us/nsn/mohican/council/code/ADM.04.11",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ADM|ADM.04|ADM.04.11|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ADM.04.11 \u2014 Non-Recourse Designation."
     },
     {
       "statuses": [
@@ -167,6 +179,7 @@
         "Stockbridge-Munsee Tribal Council Res. No. 056-25": "Element added"
       },
       "colls_changes": {},
+      "title": "2025 Council Resolutions",
       "ptag": "collection"
     },
     {
@@ -181,12 +194,17 @@
       "url": "/us/nsn/mohican/council/resolutions/2025/056-25",
       "doc_mpath": "Stockbridge-Munsee Tribal Council Res. No. 056-25|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/resolutions|2025|",
-      "reason": null
+      "reason": null,
+      "title": "Resolution No. 056-25"
     }
   ],
   "publication_name": "publication/2025-08-13",
   "codified_date": "2025-09-02",
   "reasons": {
+    "Stockbridge-Munsee Tribal Council Res. No. 055-25": [
+      "created",
+      "effective"
+    ],
     "Stockbridge-Munsee Tribal Council Res. No. 056-25": [
       "created",
       "effective"

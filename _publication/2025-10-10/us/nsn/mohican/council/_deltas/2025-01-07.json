@@ -11,20 +11,22 @@
         "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee": "Element added"
       },
       "colls_changes": {},
+      "title": "Committee By-Laws.",
       "ptag": "collection"
     },
     {
       "doc": "Stockbridge-Munsee Council Bylaws for Cultural Affairs Committee",
       "path": "\u00a75",
       "ptag": "section",
-      "cite": "Section 5",
+      "cite": "Article 5",
       "statuses": [
         "Element changed"
       ],
       "url": "/us/nsn/mohican/council/bylaws/cultural-affairs/5",
       "doc_mpath": "Stockbridge-Munsee Council Bylaws for Cultural Affairs Committee|5|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/bylaws|",
-      "reason": null
+      "reason": null,
+      "title": "Article 5 Committee Member Conduct Expectations"
     },
     {
       "doc": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee",
@@ -38,124 +40,134 @@
       "url": "/us/nsn/mohican/council/bylaws/ella-besaw-community-advisory",
       "doc_mpath": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/bylaws|",
-      "reason": null
+      "reason": null,
+      "title": "ELLA BESAW COMMUNITY ADVISORY COMMITTEE BY-LAWS"
     },
     {
       "doc": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee",
       "path": "\u00a71",
       "ptag": "section",
-      "cite": "Section 1",
+      "cite": "Article 1",
       "statuses": [
         "Element added"
       ],
       "url": "/us/nsn/mohican/council/bylaws/ella-besaw-community-advisory/1",
       "doc_mpath": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee|1|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/bylaws|",
-      "reason": null
+      "reason": null,
+      "title": "Article 1 Purpose and Authority"
     },
     {
       "doc": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee",
       "path": "\u00a72",
       "ptag": "section",
-      "cite": "Section 2",
+      "cite": "Article 2",
       "statuses": [
         "Element added"
       ],
       "url": "/us/nsn/mohican/council/bylaws/ella-besaw-community-advisory/2",
       "doc_mpath": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee|2|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/bylaws|",
-      "reason": null
+      "reason": null,
+      "title": "Article 2 Role and Responsibilities"
     },
     {
       "doc": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee",
       "path": "\u00a73",
       "ptag": "section",
-      "cite": "Section 3",
+      "cite": "Article 3",
       "statuses": [
         "Element added"
       ],
       "url": "/us/nsn/mohican/council/bylaws/ella-besaw-community-advisory/3",
       "doc_mpath": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee|3|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/bylaws|",
-      "reason": null
+      "reason": null,
+      "title": "Article 3 Composition"
     },
     {
       "doc": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee",
       "path": "\u00a74",
       "ptag": "section",
-      "cite": "Section 4",
+      "cite": "Article 4",
       "statuses": [
         "Element added"
       ],
       "url": "/us/nsn/mohican/council/bylaws/ella-besaw-community-advisory/4",
       "doc_mpath": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee|4|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/bylaws|",
-      "reason": null
+      "reason": null,
+      "title": "Article 4 Officers and their Duties"
     },
     {
       "doc": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee",
       "path": "\u00a75",
       "ptag": "section",
-      "cite": "Section 5",
+      "cite": "Article 5",
       "statuses": [
         "Element added"
       ],
       "url": "/us/nsn/mohican/council/bylaws/ella-besaw-community-advisory/5",
       "doc_mpath": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee|5|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/bylaws|",
-      "reason": null
+      "reason": null,
+      "title": "Article 5 Committee Member Conduct Expectations"
     },
     {
       "doc": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee",
       "path": "\u00a76",
       "ptag": "section",
-      "cite": "Section 6",
+      "cite": "Article 6",
       "statuses": [
         "Element added"
       ],
       "url": "/us/nsn/mohican/council/bylaws/ella-besaw-community-advisory/6",
       "doc_mpath": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee|6|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/bylaws|",
-      "reason": null
+      "reason": null,
+      "title": "Article 6 Meetings"
     },
     {
       "doc": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee",
       "path": "\u00a77",
       "ptag": "section",
-      "cite": "Section 7",
+      "cite": "Article 7",
       "statuses": [
         "Element added"
       ],
       "url": "/us/nsn/mohican/council/bylaws/ella-besaw-community-advisory/7",
       "doc_mpath": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee|7|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/bylaws|",
-      "reason": null
+      "reason": null,
+      "title": "Article 7 Stipend"
     },
     {
       "doc": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee",
       "path": "\u00a78",
       "ptag": "section",
-      "cite": "Section 8",
+      "cite": "Article 8",
       "statuses": [
         "Element added"
       ],
       "url": "/us/nsn/mohican/council/bylaws/ella-besaw-community-advisory/8",
       "doc_mpath": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee|8|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/bylaws|",
-      "reason": null
+      "reason": null,
+      "title": "Article 8 Recordkeeping"
     },
     {
       "doc": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee",
       "path": "\u00a79",
       "ptag": "section",
-      "cite": "Section 9",
+      "cite": "Article 9",
       "statuses": [
         "Element added"
       ],
       "url": "/us/nsn/mohican/council/bylaws/ella-besaw-community-advisory/9",
       "doc_mpath": "Stockbridge-Munsee Council Bylaws for Ella Besaw Community Advisory Committee|9|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/bylaws|",
-      "reason": null
+      "reason": null,
+      "title": "Article 9 Amendments"
     },
     {
       "statuses": [
@@ -168,6 +180,7 @@
         "Stockbridge-Munsee Tribal Council Meeting 2025-01-07": "Element added"
       },
       "colls_changes": {},
+      "title": "2025 Meetings",
       "ptag": "collection"
     },
     {
@@ -182,7 +195,8 @@
       "url": "/us/nsn/mohican/council/meetings/2025/2025-01-07",
       "doc_mpath": "Stockbridge-Munsee Tribal Council Meeting 2025-01-07|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/meetings|2025|",
-      "reason": null
+      "reason": null,
+      "title": "Stockbridge-Munsee Tribal Council Meeting 2025-01-07."
     },
     {
       "statuses": [
@@ -195,6 +209,7 @@
         "Stockbridge-Munsee Tribal Council Res. No. 013-25": "Element added"
       },
       "colls_changes": {},
+      "title": "2025 Council Resolutions",
       "ptag": "collection"
     },
     {
@@ -209,7 +224,8 @@
       "url": "/us/nsn/mohican/council/resolutions/2025/013-25",
       "doc_mpath": "Stockbridge-Munsee Tribal Council Res. No. 013-25|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/resolutions|2025|",
-      "reason": null
+      "reason": null,
+      "title": "Resolution No. 013-25"
     }
   ],
   "publication_name": "publication/2025-10-10",

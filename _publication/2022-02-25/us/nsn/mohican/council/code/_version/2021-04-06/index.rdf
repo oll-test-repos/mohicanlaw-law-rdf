@@ -23,7 +23,7 @@ Title BUS — Business(§§ BUS.01.01 – BUS.05.05)
 Title TAX — Tax(§§ TAX.01.01 – TAX.01.25)
 Attachments
 </dcterms:tableOfContents>
-    <dcterms:title xml:lang="en">Stockbridge-Munsee Tribal Code.</dcterms:title>
+    <dcterms:title xml:lang="en">Stockbridge-Munsee Tribal Code</dcterms:title>
     <rdf:type rdf:resource="https://open.law/us/ngo/oll/_ontology/v0.1/ontology.owl#Code"/>
     <rdf:type rdf:resource="https://open.law/us/ngo/oll/_ontology/v0.1/ontology.owl#DocumentVersion"/>
     <rdfs:label xml:lang="en">[2022-02-25/2021-04-06]: Stockbridge-Munsee Tribal Code</rdfs:label>

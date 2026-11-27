@@ -25,49 +25,49 @@ Decision
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2016/1</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2016/1#decision">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Decision</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2016 SMTCA 1|decision|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2016/1#decision</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2016/1#decision/analysis">
-    <oll:cite xml:lang="en"> , </oll:cite>
+    <oll:cite xml:lang="en">Decision, ANALYSIS</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2016 SMTCA 1|decision|analysis|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2016/1#decision/analysis</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2016/1#decision/conclusion">
-    <oll:cite xml:lang="en"> , </oll:cite>
+    <oll:cite xml:lang="en">Decision, CONCLUSION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2016 SMTCA 1|decision|conclusion|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2016/1#decision/conclusion</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2016/1#decision/historical-background">
-    <oll:cite xml:lang="en"> , </oll:cite>
+    <oll:cite xml:lang="en">Decision, HISTORICAL BACKGROUND</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2016 SMTCA 1|decision|historical-background|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2016/1#decision/historical-background</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2016/1#decision/introduction">
-    <oll:cite xml:lang="en"> , </oll:cite>
+    <oll:cite xml:lang="en">Decision, INTRODUCTION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2016 SMTCA 1|decision|introduction|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2016/1#decision/introduction</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2016/1#decision/jurisdiction">
-    <oll:cite xml:lang="en"> , </oll:cite>
+    <oll:cite xml:lang="en">Decision, JURISDICTION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2016 SMTCA 1|decision|jurisdiction|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2016/1#decision/jurisdiction</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2016/1#decision/standard-of-review">
-    <oll:cite xml:lang="en"> , </oll:cite>
+    <oll:cite xml:lang="en">Decision, STANDARD OF REVIEW</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2016 SMTCA 1|decision|standard-of-review|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>

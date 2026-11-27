@@ -32,56 +32,56 @@ Order
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2003/1</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2003/1#analysis">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Analysis</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2003 SMTCA 1|analysis|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2003/1#analysis</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2003/1#conclusion">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Conclusion</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2003 SMTCA 1|conclusion|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2003/1#conclusion</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2003/1#findings-of-facts">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Findings of Facts</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2003 SMTCA 1|findings-of-facts|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2003/1#findings-of-facts</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2003/1#issues">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Issues</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2003 SMTCA 1|issues|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2003/1#issues</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2003/1#jurisdiction">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Jurisdiction</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2003 SMTCA 1|jurisdiction|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2003/1#jurisdiction</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2003/1#opening-statement">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Opening Statement</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2003 SMTCA 1|opening-statement|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2003/1#opening-statement</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2003/1#order">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Order</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2003 SMTCA 1|order|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2003/1#order</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2003/1#scope-of-review">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Scope of Review</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2003 SMTCA 1|scope-of-review|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>

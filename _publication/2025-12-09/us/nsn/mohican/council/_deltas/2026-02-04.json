@@ -11,7 +11,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.02",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.02|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Chapter ENV.02 \u2014 Forest Resources Ordinance"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Code",
@@ -24,7 +25,8 @@
       "url": "/us/nsn/mohican/council/code/ENV.02.10",
       "doc_mpath": "Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.10|",
       "lib_mpath": "mohicanlaw/law-rdf|",
-      "reason": null
+      "reason": null,
+      "title": "Section ENV.02.10 \u2014 Forestry Activities By Waters"
     },
     {
       "doc": "Stockbridge-Munsee Tribal Council Res. No. 016-26",
@@ -37,7 +39,8 @@
       "url": "/us/nsn/mohican/council/resolutions/2026/016-26",
       "doc_mpath": "Stockbridge-Munsee Tribal Council Res. No. 016-26|",
       "lib_mpath": "mohicanlaw/law-rdf|us/nsn/mohican/council/resolutions|2026|",
-      "reason": null
+      "reason": null,
+      "title": "Resolution No. 016-26"
     }
   ],
   "publication_name": "publication/2025-12-09",

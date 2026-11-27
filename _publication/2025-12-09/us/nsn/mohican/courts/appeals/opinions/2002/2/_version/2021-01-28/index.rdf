@@ -29,35 +29,35 @@ DECISION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2002/2</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2002/2#analysis">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Analysis</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2002 SMTCA 2|analysis|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2002/2#analysis</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2002/2#background">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Background</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2002 SMTCA 2|background|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2002/2#background</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2002/2#decision">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">DECISION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2002 SMTCA 2|decision|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2002/2#decision</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2002/2#issues">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Issues</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2002 SMTCA 2|issues|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2002/2#issues</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2002/2#jurisdictional-statement">
-    <oll:cite xml:lang="en"> </oll:cite>
+    <oll:cite xml:lang="en">Jurisdictional Statement</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2002 SMTCA 2|jurisdictional-statement|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element added</oll:status>

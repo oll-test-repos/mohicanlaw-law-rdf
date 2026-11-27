@@ -14,7 +14,7 @@
     <oll:isPartOfPublication rdf:resource="https://law.mohican.com/_publication/2025-08-13"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2025-01-07/us/nsn/mohican/council/bylaws/cultural-affairs/5">
-    <oll:cite xml:lang="en">Section 5</oll:cite>
+    <oll:cite xml:lang="en">Article 5</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Council Bylaws for Cultural Affairs Committee|5|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
     <oll:status xml:lang="en">Element changed</oll:status>
