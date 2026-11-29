@@ -35,6 +35,7 @@ Attachments
     <oll:lastCodifiedDocument rdf:resource="https://law.mohican.com/_publication/2022-05-12/us/nsn/mohican/council/resolutions/2022/026-22"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-05-12/_date/2022-02-16/us/nsn/mohican/council/code/TCT.%5B07%5D">
+    <dcterms:title xml:lang="en">Chapter TCT.[07] — Change Of Name</dcterms:title>
     <oll:cite xml:lang="en">Chapter TCT.[07]</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.[07]|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -42,6 +43,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.[07]</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-05-12/_date/2022-02-16/us/nsn/mohican/council/code/TCT.07">
+    <dcterms:title xml:lang="en">Chapter TCT.07 — Change Of Name</dcterms:title>
     <oll:cite xml:lang="en">Chapter TCT.07</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.07|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -49,6 +51,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.07</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-05-12/_date/2022-02-16/us/nsn/mohican/council/code/TCT.07.01">
+    <dcterms:title xml:lang="en">Section TCT.07.01 — Authority</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.07.01</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.07|TCT.07.01|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -56,6 +59,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.07.01</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-05-12/_date/2022-02-16/us/nsn/mohican/council/code/TCT.07.02">
+    <dcterms:title xml:lang="en">Section TCT.07.02 — Petition.</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.07.02</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.07|TCT.07.02|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -63,6 +67,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.07.02</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-05-12/_date/2022-02-16/us/nsn/mohican/council/code/TCT.07.03">
+    <dcterms:title xml:lang="en">Section TCT.07.03 — Objections.</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.07.03</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.07|TCT.07.03|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -70,6 +75,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.07.03</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-05-12/_date/2022-02-16/us/nsn/mohican/council/code/TCT.07.04">
+    <dcterms:title xml:lang="en">Section TCT.07.04 — Publication.</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.07.04</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.07|TCT.07.04|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -77,6 +83,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.07.04</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-05-12/_date/2022-02-16/us/nsn/mohican/council/code/TCT.07.05">
+    <dcterms:title xml:lang="en">Section TCT.07.05 — Fees.</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.07.05</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.07|TCT.07.05|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>

@@ -35,6 +35,7 @@ Attachments
     <oll:lastCodifiedDocument rdf:resource="https://law.mohican.com/_publication/2022-02-08/us/nsn/mohican/council/resolutions/2021/032-21"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-05-27/us/nsn/mohican/council/code/ADM.01">
+    <dcterms:title xml:lang="en">Chapter ADM.01 — Procedures Ordinance</dcterms:title>
     <oll:cite xml:lang="en">Chapter ADM.01</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ADM|ADM.01|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -42,6 +43,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ADM.01</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2021-05-27/us/nsn/mohican/council/code/ADM.01.08">
+    <dcterms:title xml:lang="en">Section ADM.01.08 — Quorum, Location And Participation For Council Meetings</dcterms:title>
     <oll:cite xml:lang="en">Section ADM.01.08</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ADM|ADM.01|ADM.01.08|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>

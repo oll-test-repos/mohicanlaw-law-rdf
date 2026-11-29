@@ -26,6 +26,7 @@ ANALYSIS
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2022/2</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2022/2#analysis">
+    <dcterms:title xml:lang="en">ANALYSIS</dcterms:title>
     <oll:cite xml:lang="en">ANALYSIS</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2022 SMTCA 2|analysis|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -33,6 +34,7 @@ ANALYSIS
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2022/2#analysis</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2022/2#relevant-facts">
+    <dcterms:title xml:lang="en">RELEVANT FACTS</dcterms:title>
     <oll:cite xml:lang="en">RELEVANT FACTS</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2022 SMTCA 2|relevant-facts|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -40,6 +42,7 @@ ANALYSIS
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2022/2#relevant-facts</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2022/2#standard-of-review">
+    <dcterms:title xml:lang="en">STANDARD OF REVIEW</dcterms:title>
     <oll:cite xml:lang="en">STANDARD OF REVIEW</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2022 SMTCA 2|standard-of-review|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

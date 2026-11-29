@@ -27,6 +27,7 @@ ARGUMENT AND DECISION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2006/2</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2006/2#argument-and-decision">
+    <dcterms:title xml:lang="en">ARGUMENT AND DECISION</dcterms:title>
     <oll:cite xml:lang="en">ARGUMENT AND DECISION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2006 SMTCA 2|argument-and-decision|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -34,6 +35,7 @@ ARGUMENT AND DECISION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2006/2#argument-and-decision</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2006/2#facts">
+    <dcterms:title xml:lang="en">FACTS</dcterms:title>
     <oll:cite xml:lang="en">FACTS</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2006 SMTCA 2|facts|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -41,6 +43,7 @@ ARGUMENT AND DECISION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2006/2#facts</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2006/2#procedural-background">
+    <dcterms:title xml:lang="en">PROCEDURAL BACKGROUND</dcterms:title>
     <oll:cite xml:lang="en">PROCEDURAL BACKGROUND</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2006 SMTCA 2|procedural-background|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

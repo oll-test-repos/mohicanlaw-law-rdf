@@ -27,6 +27,7 @@ Conclusion
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2008/1</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-10-10/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2008/1#analysis">
+    <dcterms:title xml:lang="en">Analysis</dcterms:title>
     <oll:cite xml:lang="en">Analysis</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2008 SMTCA 1|analysis|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -34,6 +35,7 @@ Conclusion
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2008/1#analysis</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-10-10/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2008/1#conclusion">
+    <dcterms:title xml:lang="en">Conclusion</dcterms:title>
     <oll:cite xml:lang="en">Conclusion</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2008 SMTCA 1|conclusion|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -41,6 +43,7 @@ Conclusion
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2008/1#conclusion</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-10-10/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2008/1#procedural-history">
+    <dcterms:title xml:lang="en">Procedural History</dcterms:title>
     <oll:cite xml:lang="en">Procedural History</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2008 SMTCA 1|procedural-history|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

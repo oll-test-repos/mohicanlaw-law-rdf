@@ -27,6 +27,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2016/4</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2016/4#conclusion">
+    <dcterms:title xml:lang="en">CONCLUSION</dcterms:title>
     <oll:cite xml:lang="en">CONCLUSION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2016 SMTCA 4|conclusion|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -34,6 +35,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2016/4#conclusion</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2016/4#procedural-background">
+    <dcterms:title xml:lang="en">PROCEDURAL BACKGROUND</dcterms:title>
     <oll:cite xml:lang="en">PROCEDURAL BACKGROUND</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2016 SMTCA 4|procedural-background|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -41,6 +43,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2016/4#procedural-background</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2016/4#standard-of-review">
+    <dcterms:title xml:lang="en">STANDARD OF REVIEW</dcterms:title>
     <oll:cite xml:lang="en">STANDARD OF REVIEW</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2016 SMTCA 4|standard-of-review|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -48,6 +51,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2016/4#standard-of-review</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2016/4#standard-of-review/denial-of-trial-on-the-merits-of-the-case">
+    <dcterms:title xml:lang="en">Denial of Trial on the Merits of the Case</dcterms:title>
     <oll:cite xml:lang="en">STANDARD OF REVIEW, Denial of Trial on the Merits of the Case</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2016 SMTCA 4|standard-of-review|denial-of-trial-on-the-merits-of-the-case|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -55,6 +59,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2016/4#standard-of-review/denial-of-trial-on-the-merits-of-the-case</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2016/4#standard-of-review/timelines-taken-by-the-courts">
+    <dcterms:title xml:lang="en">Timelines Taken by the Courts</dcterms:title>
     <oll:cite xml:lang="en">STANDARD OF REVIEW, Timelines Taken by the Courts</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2016 SMTCA 4|standard-of-review|timelines-taken-by-the-courts|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

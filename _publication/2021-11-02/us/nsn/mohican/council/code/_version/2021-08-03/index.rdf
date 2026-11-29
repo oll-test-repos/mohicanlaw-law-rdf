@@ -35,6 +35,7 @@ Attachments
     <oll:lastCodifiedDocument rdf:resource="https://law.mohican.com/_publication/2021-11-02/us/nsn/mohican/council/resolutions/2021/042-21"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01">
+    <dcterms:title xml:lang="en">Chapter ENV.01 — Fish And Wildlife Ordinance</dcterms:title>
     <oll:cite xml:lang="en">Chapter ENV.01</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -42,6 +43,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.01</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01.01">
+    <dcterms:title xml:lang="en">Section ENV.01.01 — Tribal Council Purpose And Findings</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.01.01</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.01|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -49,6 +51,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.01.01</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01.03">
+    <dcterms:title xml:lang="en">Section ENV.01.03 — Definitions</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.01.03</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.03|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -56,6 +59,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.01.03</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01.08">
+    <dcterms:title xml:lang="en">Section ENV.01.08 — License, Permits, And Harvest Tags (Enrolled Member And Minor-Aged Direct Descendent)</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.01.08</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.08|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -63,6 +67,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.01.08</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01.09">
+    <dcterms:title xml:lang="en">Section ENV.01.09 — Permittee Hunting Permits And Fees</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.01.09</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.09|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -70,6 +75,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.01.09</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01.10">
+    <dcterms:title xml:lang="en">Section ENV.01.10 — Deer Hunting Regulations</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.01.10</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.10|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -77,6 +83,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.01.10</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01.12">
+    <dcterms:title xml:lang="en">Section ENV.01.12 — Hunting Regulations – In General</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.01.12</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.12|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -84,6 +91,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.01.12</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01.13">
+    <dcterms:title xml:lang="en">Section ENV.01.13 — Bear Hunting Regulations</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.01.13</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.13|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -91,6 +99,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.01.13</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01.14">
+    <dcterms:title xml:lang="en">Section ENV.01.14 — Turkey Hunting Regulations</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.01.14</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.14|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -98,6 +107,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.01.14</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01.15">
+    <dcterms:title xml:lang="en">Section ENV.01.15 — Small Game, Migratory Bird And Grouse Regulations</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.01.15</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.15|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -105,6 +115,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.01.15</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01.17">
+    <dcterms:title xml:lang="en">Section ENV.01.17 — Hunting Infractions</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.01.17</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.17|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -112,6 +123,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.01.17</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01.18">
+    <dcterms:title xml:lang="en">Section ENV.01.18 — Mandatory Registration / Wildlife Count</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.01.18</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.18|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -119,6 +131,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.01.18</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01.19">
+    <dcterms:title xml:lang="en">Section ENV.01.19 — Fishing Regulations</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.01.19</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.19|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -126,6 +139,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.01.19</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01.21">
+    <dcterms:title xml:lang="en">Section ENV.01.21 — Fishing Infractions</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.01.21</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.21|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -133,6 +147,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.01.21</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01.22">
+    <dcterms:title xml:lang="en">Section ENV.01.22 — Fur-Bearing Animals And Trapping Regulations</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.01.22</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.22|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -140,6 +155,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.01.22</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01.24">
+    <dcterms:title xml:lang="en">Section ENV.01.24 — Trapping Infractions</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.01.24</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.24|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -147,6 +163,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.01.24</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01.25">
+    <dcterms:title xml:lang="en">Section ENV.01.25 — Motor Vehicles</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.01.25</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.25|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -154,6 +171,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.01.25</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01.26">
+    <dcterms:title xml:lang="en">Section ENV.01.26 — Motor Vehicle And Transportation Related Infractions</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.01.26</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.26|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -161,6 +179,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.01.26</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01.27">
+    <dcterms:title xml:lang="en">Section ENV.01.27 — Protected Species</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.01.27</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.27|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -168,6 +187,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.01.27</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-11-02/_date/2021-08-03/us/nsn/mohican/council/code/ENV.01.29">
+    <dcterms:title xml:lang="en">Section ENV.01.29 — Enforcement</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.01.29</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.01|ENV.01.29|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>

@@ -32,6 +32,7 @@ Decision
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2010/2</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2010/2#analysis">
+    <dcterms:title xml:lang="en">Analysis</dcterms:title>
     <oll:cite xml:lang="en">Analysis</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2010 SMTCA 2|analysis|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -39,6 +40,7 @@ Decision
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2010/2#analysis</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2010/2#applicable-law">
+    <dcterms:title xml:lang="en">Applicable Law</dcterms:title>
     <oll:cite xml:lang="en">Applicable Law</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2010 SMTCA 2|applicable-law|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -46,6 +48,7 @@ Decision
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2010/2#applicable-law</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2010/2#conclusion">
+    <dcterms:title xml:lang="en">Conclusion</dcterms:title>
     <oll:cite xml:lang="en">Conclusion</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2010 SMTCA 2|conclusion|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -53,6 +56,7 @@ Decision
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2010/2#conclusion</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2010/2#decision">
+    <dcterms:title xml:lang="en">Decision</dcterms:title>
     <oll:cite xml:lang="en">Decision</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2010 SMTCA 2|decision|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -60,6 +64,7 @@ Decision
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2010/2#decision</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2010/2#facts">
+    <dcterms:title xml:lang="en">Facts</dcterms:title>
     <oll:cite xml:lang="en">Facts</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2010 SMTCA 2|facts|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -67,6 +72,7 @@ Decision
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2010/2#facts</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2010/2#issue">
+    <dcterms:title xml:lang="en">Issue</dcterms:title>
     <oll:cite xml:lang="en">Issue</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2010 SMTCA 2|issue|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -74,6 +80,7 @@ Decision
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2010/2#issue</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2010/2#jurisdictional-statement">
+    <dcterms:title xml:lang="en">Jurisdictional Statement</dcterms:title>
     <oll:cite xml:lang="en">Jurisdictional Statement</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2010 SMTCA 2|jurisdictional-statement|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -81,6 +88,7 @@ Decision
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2010/2#jurisdictional-statement</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2010/2#scope-of-review">
+    <dcterms:title xml:lang="en">Scope of Review</dcterms:title>
     <oll:cite xml:lang="en">Scope of Review</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2010 SMTCA 2|scope-of-review|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

@@ -35,6 +35,7 @@ Attachments
     <oll:lastCodifiedDocument rdf:resource="https://law.mohican.com/_publication/2025-12-09/us/nsn/mohican/council/resolutions/2022/024-22"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/SAF.04">
+    <dcterms:title xml:lang="en">Chapter SAF.04 — Communicable Disease, Vaccination, And Quarantine Ordinance</dcterms:title>
     <oll:cite xml:lang="en">Chapter SAF.04</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|SAF|SAF.04|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -42,6 +43,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/SAF.04</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/SAF.04.01">
+    <dcterms:title xml:lang="en">Section SAF.04.01 — Council Findings And Authority</dcterms:title>
     <oll:cite xml:lang="en">Section SAF.04.01</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|SAF|SAF.04|SAF.04.01|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -49,6 +51,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/SAF.04.01</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/SAF.04.02">
+    <dcterms:title xml:lang="en">Section SAF.04.02 — Definitions</dcterms:title>
     <oll:cite xml:lang="en">Section SAF.04.02</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|SAF|SAF.04|SAF.04.02|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -56,6 +59,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/SAF.04.02</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/SAF.04.03">
+    <dcterms:title xml:lang="en">Section SAF.04.03 — Public Health State Of Emergency Response</dcterms:title>
     <oll:cite xml:lang="en">Section SAF.04.03</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|SAF|SAF.04|SAF.04.03|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -63,6 +67,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/SAF.04.03</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/SAF.04.04">
+    <dcterms:title xml:lang="en">Section SAF.04.04 — Public Health Emergency Response</dcterms:title>
     <oll:cite xml:lang="en">Section SAF.04.04</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|SAF|SAF.04|SAF.04.04|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -70,6 +75,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/SAF.04.04</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/SAF.04.05">
+    <dcterms:title xml:lang="en">Section SAF.04.05 — Enforcement</dcterms:title>
     <oll:cite xml:lang="en">Section SAF.04.05</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|SAF|SAF.04|SAF.04.05|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -77,6 +83,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/SAF.04.05</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/SAF.04.06">
+    <dcterms:title xml:lang="en">Section SAF.04.06 — Severability</dcterms:title>
     <oll:cite xml:lang="en">Section SAF.04.06</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|SAF|SAF.04|SAF.04.06|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -84,6 +91,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/SAF.04.06</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/SAF.04.07">
+    <dcterms:title xml:lang="en">Section SAF.04.07 — Non-Quarantinable Diseases</dcterms:title>
     <oll:cite xml:lang="en">Section SAF.04.07</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|SAF|SAF.04|SAF.04.07|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -91,6 +99,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/SAF.04.07</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/TCT.%5B07%5D">
+    <dcterms:title xml:lang="en">Chapter TCT.[07] — Change Of Name</dcterms:title>
     <oll:cite xml:lang="en">Chapter TCT.[07]</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.[07]|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -98,6 +107,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.[07]</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/TCT.%5B07%5D.01">
+    <dcterms:title xml:lang="en">Section TCT.[07].01 — Authority</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.[07].01</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.[07]|TCT.[07].01|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -105,6 +115,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.[07].01</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/TCT.%5B07%5D.02">
+    <dcterms:title xml:lang="en">Section TCT.[07].02 — Petition.</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.[07].02</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.[07]|TCT.[07].02|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -112,6 +123,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.[07].02</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/TCT.%5B07%5D.03">
+    <dcterms:title xml:lang="en">Section TCT.[07].03 — Objections.</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.[07].03</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.[07]|TCT.[07].03|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -119,6 +131,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.[07].03</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/TCT.%5B07%5D.04">
+    <dcterms:title xml:lang="en">Section TCT.[07].04 — Publication.</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.[07].04</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.[07]|TCT.[07].04|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -126,6 +139,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.[07].04</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/TCT.%5B07%5D.05">
+    <dcterms:title xml:lang="en">Section TCT.[07].05 — Fees.</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.[07].05</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.[07]|TCT.[07].05|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -133,6 +147,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.[07].05</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/TCT.06">
+    <dcterms:title xml:lang="en">Chapter TCT.06 — Healing to Wellness Court Ordinance</dcterms:title>
     <oll:cite xml:lang="en">Chapter TCT.06</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.06|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -140,6 +155,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.06</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/TCT.06.01">
+    <dcterms:title xml:lang="en">Section TCT.06.01 — Purpose and Authority</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.06.01</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.06|TCT.06.01|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -147,6 +163,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.06.01</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/TCT.06.02">
+    <dcterms:title xml:lang="en">Section TCT.06.02 — Definitions</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.06.02</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.06|TCT.06.02|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -154,6 +171,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.06.02</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/TCT.06.03">
+    <dcterms:title xml:lang="en">Section TCT.06.03 — Establishment Of The Healing To Wellness Court</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.06.03</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.06|TCT.06.03|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -161,6 +179,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.06.03</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/TCT.06.04">
+    <dcterms:title xml:lang="en">Section TCT.06.04 — Referral From Authorizing Jurisdiction To The Healing to Wellness Court</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.06.04</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.06|TCT.06.04|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -168,6 +187,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.06.04</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/TCT.06.05">
+    <dcterms:title xml:lang="en">Section TCT.06.05 — Determination Of Eligibility By Team And Admission For Participation</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.06.05</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.06|TCT.06.05|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -175,6 +195,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.06.05</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/TCT.06.06">
+    <dcterms:title xml:lang="en">Section TCT.06.06 — Healing to Wellness Court Program Elements</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.06.06</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.06|TCT.06.06|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -182,6 +203,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.06.06</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/TCT.06.07">
+    <dcterms:title xml:lang="en">Section TCT.06.07 — Completion Of Healing to Wellness Court Program</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.06.07</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.06|TCT.06.07|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -189,6 +211,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.06.07</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2022-01-18/us/nsn/mohican/council/code/TCT.06.08">
+    <dcterms:title xml:lang="en">Section TCT.06.08 — Records And Communications</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.06.08</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.06|TCT.06.08|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>

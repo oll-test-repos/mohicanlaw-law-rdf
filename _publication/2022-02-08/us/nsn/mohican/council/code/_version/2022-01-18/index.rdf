@@ -35,6 +35,7 @@ Attachments
     <oll:lastCodifiedDocument rdf:resource="https://law.mohican.com/_publication/2022-02-08/us/nsn/mohican/council/resolutions/2022/024-22"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2022-01-18/us/nsn/mohican/council/code/SAF.04">
+    <dcterms:title xml:lang="en">Chapter SAF.04 — Communicable Disease, Vaccination, And Quarantine Ordinance</dcterms:title>
     <oll:cite xml:lang="en">Chapter SAF.04</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|SAF|SAF.04|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -42,6 +43,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/SAF.04</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2022-01-18/us/nsn/mohican/council/code/SAF.04.01">
+    <dcterms:title xml:lang="en">Section SAF.04.01 — Council Findings And Authority</dcterms:title>
     <oll:cite xml:lang="en">Section SAF.04.01</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|SAF|SAF.04|SAF.04.01|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -49,6 +51,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/SAF.04.01</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2022-01-18/us/nsn/mohican/council/code/SAF.04.02">
+    <dcterms:title xml:lang="en">Section SAF.04.02 — Definitions</dcterms:title>
     <oll:cite xml:lang="en">Section SAF.04.02</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|SAF|SAF.04|SAF.04.02|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -56,6 +59,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/SAF.04.02</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2022-01-18/us/nsn/mohican/council/code/SAF.04.03">
+    <dcterms:title xml:lang="en">Section SAF.04.03 — Public Health State Of Emergency Response</dcterms:title>
     <oll:cite xml:lang="en">Section SAF.04.03</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|SAF|SAF.04|SAF.04.03|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -63,6 +67,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/SAF.04.03</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2022-01-18/us/nsn/mohican/council/code/SAF.04.04">
+    <dcterms:title xml:lang="en">Section SAF.04.04 — Public Health Emergency Response</dcterms:title>
     <oll:cite xml:lang="en">Section SAF.04.04</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|SAF|SAF.04|SAF.04.04|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -70,6 +75,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/SAF.04.04</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2022-01-18/us/nsn/mohican/council/code/SAF.04.05">
+    <dcterms:title xml:lang="en">Section SAF.04.05 — Enforcement</dcterms:title>
     <oll:cite xml:lang="en">Section SAF.04.05</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|SAF|SAF.04|SAF.04.05|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -77,6 +83,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/SAF.04.05</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2022-01-18/us/nsn/mohican/council/code/SAF.04.06">
+    <dcterms:title xml:lang="en">Section SAF.04.06 — Severability</dcterms:title>
     <oll:cite xml:lang="en">Section SAF.04.06</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|SAF|SAF.04|SAF.04.06|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -84,6 +91,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/SAF.04.06</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2022-02-08/_date/2022-01-18/us/nsn/mohican/council/code/SAF.04.07">
+    <dcterms:title xml:lang="en">Section SAF.04.07 — Non-Quarantinable Diseases</dcterms:title>
     <oll:cite xml:lang="en">Section SAF.04.07</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|SAF|SAF.04|SAF.04.07|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>

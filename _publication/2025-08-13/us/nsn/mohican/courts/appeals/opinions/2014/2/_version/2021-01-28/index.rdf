@@ -28,6 +28,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2014/2</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2014/2#conclusion">
+    <dcterms:title xml:lang="en">CONCLUSION</dcterms:title>
     <oll:cite xml:lang="en">CONCLUSION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2014 SMTCA 2|conclusion|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -35,6 +36,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2014/2#conclusion</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2014/2#discussion">
+    <dcterms:title xml:lang="en">DISCUSSION</dcterms:title>
     <oll:cite xml:lang="en">DISCUSSION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2014 SMTCA 2|discussion|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -42,6 +44,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2014/2#discussion</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2014/2#discussion/due-process">
+    <dcterms:title xml:lang="en">Due process</dcterms:title>
     <oll:cite xml:lang="en">DISCUSSION, Due process</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2014 SMTCA 2|discussion|due-process|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -49,6 +52,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2014/2#discussion/due-process</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2014/2#discussion/grant-of-summary-judgment">
+    <dcterms:title xml:lang="en">Grant of summary judgment</dcterms:title>
     <oll:cite xml:lang="en">DISCUSSION, Grant of summary judgment</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2014 SMTCA 2|discussion|grant-of-summary-judgment|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -56,6 +60,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2014/2#discussion/grant-of-summary-judgment</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2014/2#discussion/jurisdiction">
+    <dcterms:title xml:lang="en">Jurisdiction</dcterms:title>
     <oll:cite xml:lang="en">DISCUSSION, Jurisdiction</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2014 SMTCA 2|discussion|jurisdiction|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -63,6 +68,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2014/2#discussion/jurisdiction</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2014/2#discussion/statute-of-limitations">
+    <dcterms:title xml:lang="en">Statute of limitations</dcterms:title>
     <oll:cite xml:lang="en">DISCUSSION, Statute of limitations</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2014 SMTCA 2|discussion|statute-of-limitations|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -70,6 +76,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2014/2#discussion/statute-of-limitations</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2014/2#introduction">
+    <dcterms:title xml:lang="en">INTRODUCTION</dcterms:title>
     <oll:cite xml:lang="en">INTRODUCTION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2014 SMTCA 2|introduction|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -77,6 +84,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2014/2#introduction</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2014/2#statement-of-the-case">
+    <dcterms:title xml:lang="en">STATEMENT OF THE CASE</dcterms:title>
     <oll:cite xml:lang="en">STATEMENT OF THE CASE</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2014 SMTCA 2|statement-of-the-case|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

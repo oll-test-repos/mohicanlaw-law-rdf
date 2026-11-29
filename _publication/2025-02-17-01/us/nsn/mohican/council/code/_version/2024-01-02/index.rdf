@@ -35,6 +35,7 @@ Attachments
     <oll:lastCodifiedDocument rdf:resource="https://law.mohican.com/_publication/2025-02-17-01/us/nsn/mohican/council/resolutions/2024/009-24"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-02-17-01/_date/2024-01-02/us/nsn/mohican/council/code/TCT.06">
+    <dcterms:title xml:lang="en">Chapter TCT.06 — Healing to Wellness Court Ordinance</dcterms:title>
     <oll:cite xml:lang="en">Chapter TCT.06</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.06|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -42,6 +43,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.06</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-02-17-01/_date/2024-01-02/us/nsn/mohican/council/code/TCT.06.06">
+    <dcterms:title xml:lang="en">Section TCT.06.06 — Healing to Wellness Court Program Elements</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.06.06</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.06|TCT.06.06|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -49,6 +51,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/TCT.06.06</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-02-17-01/_date/2024-01-02/us/nsn/mohican/council/code/TCT.06.08">
+    <dcterms:title xml:lang="en">Section TCT.06.08 — Records And Communications</dcterms:title>
     <oll:cite xml:lang="en">Section TCT.06.08</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|TCT|TCT.06|TCT.06.08|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>

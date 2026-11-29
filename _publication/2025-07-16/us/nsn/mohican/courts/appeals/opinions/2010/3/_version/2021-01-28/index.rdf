@@ -27,6 +27,7 @@ ANALYSIS
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2010/3</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2010/3#analysis">
+    <dcterms:title xml:lang="en">ANALYSIS</dcterms:title>
     <oll:cite xml:lang="en">ANALYSIS</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2010 SMTCA 3|analysis|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -34,6 +35,7 @@ ANALYSIS
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2010/3#analysis</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2010/3#facts">
+    <dcterms:title xml:lang="en">FACTS</dcterms:title>
     <oll:cite xml:lang="en">FACTS</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2010 SMTCA 3|facts|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -41,6 +43,7 @@ ANALYSIS
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2010/3#facts</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2010/3#statute">
+    <dcterms:title xml:lang="en">STATUTE</dcterms:title>
     <oll:cite xml:lang="en">STATUTE</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2010 SMTCA 3|statute|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

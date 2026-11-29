@@ -28,6 +28,7 @@ Order
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2016/6</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2016/6#background">
+    <dcterms:title xml:lang="en">Background</dcterms:title>
     <oll:cite xml:lang="en">Background</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2016 SMTCA 6|background|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -35,6 +36,7 @@ Order
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2016/6#background</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2016/6#issues-presented">
+    <dcterms:title xml:lang="en">Issues Presented</dcterms:title>
     <oll:cite xml:lang="en">Issues Presented</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2016 SMTCA 6|issues-presented|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -42,6 +44,7 @@ Order
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2016/6#issues-presented</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2016/6#jurisdiction">
+    <dcterms:title xml:lang="en">Jurisdiction</dcterms:title>
     <oll:cite xml:lang="en">Jurisdiction</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2016 SMTCA 6|jurisdiction|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -49,6 +52,7 @@ Order
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2016/6#jurisdiction</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2016/6#order">
+    <dcterms:title xml:lang="en">Order</dcterms:title>
     <oll:cite xml:lang="en">Order</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2016 SMTCA 6|order|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

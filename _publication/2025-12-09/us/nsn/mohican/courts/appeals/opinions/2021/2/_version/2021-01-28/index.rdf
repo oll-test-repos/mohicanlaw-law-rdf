@@ -25,6 +25,7 @@ BACKGROUND
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2021/2</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2021/2#background">
+    <dcterms:title xml:lang="en">BACKGROUND</dcterms:title>
     <oll:cite xml:lang="en">BACKGROUND</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2021 SMTCA 2|background|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -32,6 +33,7 @@ BACKGROUND
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2021/2#background</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2021/2#opinion">
+    <dcterms:title xml:lang="en">OPINION</dcterms:title>
     <oll:cite xml:lang="en">OPINION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2021 SMTCA 2|opinion|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

@@ -29,6 +29,7 @@ V. ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2020/1</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-10-10/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2020/1#discussion">
+    <dcterms:title xml:lang="en">IV. DISCUSSION</dcterms:title>
     <oll:cite xml:lang="en">IV.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2020 SMTCA 1|discussion|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -36,6 +37,7 @@ V. ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2020/1#discussion</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-10-10/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2020/1#issue">
+    <dcterms:title xml:lang="en">II. ISSUE</dcterms:title>
     <oll:cite xml:lang="en">II.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2020 SMTCA 1|issue|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -43,6 +45,7 @@ V. ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2020/1#issue</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-10-10/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2020/1#order">
+    <dcterms:title xml:lang="en">V. ORDER</dcterms:title>
     <oll:cite xml:lang="en">V.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2020 SMTCA 1|order|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -50,6 +53,7 @@ V. ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2020/1#order</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-10-10/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2020/1#short-answer">
+    <dcterms:title xml:lang="en">III. SHORT ANSWER</dcterms:title>
     <oll:cite xml:lang="en">III.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2020 SMTCA 1|short-answer|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -57,6 +61,7 @@ V. ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2020/1#short-answer</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-10-10/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2020/1#summary">
+    <dcterms:title xml:lang="en">I. SUMMARY</dcterms:title>
     <oll:cite xml:lang="en">I.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2020 SMTCA 1|summary|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -64,6 +69,7 @@ V. ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2020/1#summary</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-10-10/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2020/1#summary/background">
+    <dcterms:title xml:lang="en">BACKGROUND</dcterms:title>
     <oll:cite xml:lang="en">I., BACKGROUND</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2020 SMTCA 1|summary|background|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

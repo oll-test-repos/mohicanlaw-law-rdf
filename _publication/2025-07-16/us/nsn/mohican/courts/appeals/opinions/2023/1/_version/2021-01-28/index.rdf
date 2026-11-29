@@ -29,6 +29,7 @@ VI. CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2023/1</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2023/1#abuse-of-discretion-standard">
+    <dcterms:title xml:lang="en">V. ABUSE OF DISCRETION STANDARD</dcterms:title>
     <oll:cite xml:lang="en">V.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2023 SMTCA 1|abuse-of-discretion-standard|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -36,6 +37,7 @@ VI. CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2023/1#abuse-of-discretion-standard</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2023/1#appellants-argument">
+    <dcterms:title xml:lang="en">III. APPELLANTS' ARGUMENT</dcterms:title>
     <oll:cite xml:lang="en">III.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2023 SMTCA 1|appellants-argument|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -43,6 +45,7 @@ VI. CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2023/1#appellants-argument</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2023/1#appellees-argument">
+    <dcterms:title xml:lang="en">IV. APPELLEES' ARGUMENT</dcterms:title>
     <oll:cite xml:lang="en">IV.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2023 SMTCA 1|appellees-argument|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -50,6 +53,7 @@ VI. CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2023/1#appellees-argument</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2023/1#conclusion">
+    <dcterms:title xml:lang="en">VI. CONCLUSION</dcterms:title>
     <oll:cite xml:lang="en">VI.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2023 SMTCA 1|conclusion|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -57,6 +61,7 @@ VI. CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2023/1#conclusion</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2023/1#introduction">
+    <dcterms:title xml:lang="en">I. INTRODUCTION</dcterms:title>
     <oll:cite xml:lang="en">I.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2023 SMTCA 1|introduction|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -64,6 +69,7 @@ VI. CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2023/1#introduction</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2023/1#summary">
+    <dcterms:title xml:lang="en">II. SUMMARY</dcterms:title>
     <oll:cite xml:lang="en">II.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2023 SMTCA 1|summary|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

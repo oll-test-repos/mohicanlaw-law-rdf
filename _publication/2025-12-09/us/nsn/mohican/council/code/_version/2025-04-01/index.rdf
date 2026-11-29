@@ -35,6 +35,7 @@ Attachments
     <oll:lastCodifiedDocument rdf:resource="https://law.mohican.com/_publication/2025-12-09/us/nsn/mohican/council/resolutions/2025/028-25"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02">
+    <dcterms:title xml:lang="en">Chapter ENV.02 — Forest Resources Ordinance</dcterms:title>
     <oll:cite xml:lang="en">Chapter ENV.02</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -42,6 +43,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.02">
+    <dcterms:title xml:lang="en">Section ENV.02.02 — Definitions</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.02</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.02|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -49,6 +51,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02.02</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.03">
+    <dcterms:title xml:lang="en">Section ENV.02.03 — Committee Mission Statement</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.03</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.03|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -56,6 +59,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02.03</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.04">
+    <dcterms:title xml:lang="en">Section ENV.02.04 — Committee Objectives</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.04</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.04|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -63,6 +67,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02.04</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.05">
+    <dcterms:title xml:lang="en">Section ENV.02.05 — Committee By-Laws</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.05</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.05|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -70,6 +75,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02.05</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.06">
+    <dcterms:title xml:lang="en">Section ENV.02.06 — Tribal Council</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.06</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.06|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -77,6 +83,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02.06</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.07">
+    <dcterms:title xml:lang="en">Section ENV.02.07 — Forestry Staff</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.07</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.07|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -84,6 +91,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02.07</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.09">
+    <dcterms:title xml:lang="en">Section ENV.02.09 — Harvesting Of Non-Timber Forest Products</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.09</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.09|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -91,6 +99,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02.09</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.10">
+    <dcterms:title xml:lang="en">Section ENV.02.10 — Forestry Activities By Waters</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.10</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.10|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -98,6 +107,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02.10</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.11">
+    <dcterms:title xml:lang="en">Section ENV.02.11 — Disease Or Infested Trees</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.11</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.11|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -105,6 +115,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02.11</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.12">
+    <dcterms:title xml:lang="en">Section ENV.02.12 — Forest Roads</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.12</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.12|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -112,6 +123,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02.12</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.14">
+    <dcterms:title xml:lang="en">Section ENV.02.14 — Forestry Staff Approved Permits</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.14</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.14|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -119,6 +131,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02.14</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.15">
+    <dcterms:title xml:lang="en">Section ENV.02.15 — Tribal Council Approved Permits</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.15</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.15|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -126,6 +139,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02.15</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.17">
+    <dcterms:title xml:lang="en">Section ENV.02.17 — Denial Or Revocation Of Permit(s), Contracts, Amendments, or Contract Extensions</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.17</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.17|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -133,6 +147,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02.17</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.18">
+    <dcterms:title xml:lang="en">Section ENV.02.18 — Forest Product Sales – Generally</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.18</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.18|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -140,6 +155,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02.18</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.19">
+    <dcterms:title xml:lang="en">Section ENV.02.19 — Open Market Sale Of Standing Timber</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.19</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.19|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -147,6 +163,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02.19</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.20">
+    <dcterms:title xml:lang="en">Section ENV.02.20 — Tribal Forest Enterprise Sale Of Standing Timber</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.20</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.20|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -154,6 +171,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02.20</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.21">
+    <dcterms:title xml:lang="en">Section ENV.02.21 — Tribal Forest Enterprise Sale Of Forest Products</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.21</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.21|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -161,6 +179,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02.21</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.22">
+    <dcterms:title xml:lang="en">Section ENV.02.22 — Emergency/Small Lot Tribal Forest Enterprise Sale</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.22</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.22|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -168,6 +187,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02.22</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.23">
+    <dcterms:title xml:lang="en">Section ENV.02.23 — Tribal Timber Sale Bid Policy</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.23</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.23|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -175,6 +195,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02.23</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2025-04-01/us/nsn/mohican/council/code/ENV.02.26">
+    <dcterms:title xml:lang="en">Section ENV.02.26 — Enforcement</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.26</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.26|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>

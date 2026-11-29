@@ -35,6 +35,7 @@ Attachments
     <oll:lastCodifiedDocument rdf:resource="https://law.mohican.com/_publication/2021-04-23-01/us/nsn/mohican/council/resolutions/2021/026-21"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/ADM.03">
+    <dcterms:title xml:lang="en">Chapter ADM.03 — Tribal Registry Office</dcterms:title>
     <oll:cite xml:lang="en">Chapter ADM.03</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ADM|ADM.03|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -42,6 +43,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ADM.03</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/ADM.03.01">
+    <dcterms:title xml:lang="en">Section ADM.03.01 — Purpose</dcterms:title>
     <oll:cite xml:lang="en">Section ADM.03.01</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ADM|ADM.03|ADM.03.01|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -49,6 +51,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ADM.03.01</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/ADM.03.02">
+    <dcterms:title xml:lang="en">Section ADM.03.02 — Types Of Records</dcterms:title>
     <oll:cite xml:lang="en">Section ADM.03.02</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ADM|ADM.03|ADM.03.02|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -56,6 +59,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ADM.03.02</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/ADM.03.03">
+    <dcterms:title xml:lang="en">Section ADM.03.03 — Recordable Documents</dcterms:title>
     <oll:cite xml:lang="en">Section ADM.03.03</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ADM|ADM.03|ADM.03.03|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -63,6 +67,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ADM.03.03</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/ADM.03.04">
+    <dcterms:title xml:lang="en">Section ADM.03.04 — Accessibility</dcterms:title>
     <oll:cite xml:lang="en">Section ADM.03.04</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ADM|ADM.03|ADM.03.04|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -70,6 +75,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ADM.03.04</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/ADM.03.05">
+    <dcterms:title xml:lang="en">Section ADM.03.05 — Uses</dcterms:title>
     <oll:cite xml:lang="en">Section ADM.03.05</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ADM|ADM.03|ADM.03.05|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -77,6 +83,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ADM.03.05</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/ADM.03.06">
+    <dcterms:title xml:lang="en">Section ADM.03.06 — Person Responsible For Tribal Registry</dcterms:title>
     <oll:cite xml:lang="en">Section ADM.03.06</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ADM|ADM.03|ADM.03.06|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -84,6 +91,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ADM.03.06</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/ADM.03.07">
+    <dcterms:title xml:lang="en">Section ADM.03.07 — Duties Of Responsible Person</dcterms:title>
     <oll:cite xml:lang="en">Section ADM.03.07</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ADM|ADM.03|ADM.03.07|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -91,6 +99,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ADM.03.07</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/ADM.03.08">
+    <dcterms:title xml:lang="en">Section ADM.03.08 — Receiving And Recording Of Documents</dcterms:title>
     <oll:cite xml:lang="en">Section ADM.03.08</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ADM|ADM.03|ADM.03.08|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -98,6 +107,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ADM.03.08</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/ADM.03.09">
+    <dcterms:title xml:lang="en">Section ADM.03.09 — Files Maintenance</dcterms:title>
     <oll:cite xml:lang="en">Section ADM.03.09</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ADM|ADM.03|ADM.03.09|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -105,6 +115,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ADM.03.09</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/ADM.03.10">
+    <dcterms:title xml:lang="en">Section ADM.03.10 — Electronic Records</dcterms:title>
     <oll:cite xml:lang="en">Section ADM.03.10</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ADM|ADM.03|ADM.03.10|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -112,6 +123,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ADM.03.10</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/ADM.03.11">
+    <dcterms:title xml:lang="en">Section ADM.03.11 — Effective Date</dcterms:title>
     <oll:cite xml:lang="en">Section ADM.03.11</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ADM|ADM.03|ADM.03.11|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -119,6 +131,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ADM.03.11</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/ADM.03.12">
+    <dcterms:title xml:lang="en">Section ADM.03.12 — Coverage, Severability, Amendments</dcterms:title>
     <oll:cite xml:lang="en">Section ADM.03.12</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ADM|ADM.03|ADM.03.12|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -126,6 +139,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ADM.03.12</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/PRP.03">
+    <dcterms:title xml:lang="en">Chapter PRP.03 — [Recodified]</dcterms:title>
     <oll:cite xml:lang="en">Chapter PRP.03</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|PRP|PRP.03|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -134,6 +148,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/PRP.03</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/PRP.03.01">
+    <dcterms:title xml:lang="en">Section PRP.03.01 — Purpose</dcterms:title>
     <oll:cite xml:lang="en">Section PRP.03.01</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|PRP|PRP.03|PRP.03.01|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -141,6 +156,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/PRP.03.01</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/PRP.03.02">
+    <dcterms:title xml:lang="en">Section PRP.03.02 — Types Of Records</dcterms:title>
     <oll:cite xml:lang="en">Section PRP.03.02</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|PRP|PRP.03|PRP.03.02|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -148,6 +164,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/PRP.03.02</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/PRP.03.03">
+    <dcterms:title xml:lang="en">Section PRP.03.03 — Recordable Documents</dcterms:title>
     <oll:cite xml:lang="en">Section PRP.03.03</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|PRP|PRP.03|PRP.03.03|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -155,6 +172,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/PRP.03.03</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/PRP.03.04">
+    <dcterms:title xml:lang="en">Section PRP.03.04 — Accessibility</dcterms:title>
     <oll:cite xml:lang="en">Section PRP.03.04</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|PRP|PRP.03|PRP.03.04|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -162,6 +180,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/PRP.03.04</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/PRP.03.05">
+    <dcterms:title xml:lang="en">Section PRP.03.05 — Uses</dcterms:title>
     <oll:cite xml:lang="en">Section PRP.03.05</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|PRP|PRP.03|PRP.03.05|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -169,6 +188,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/PRP.03.05</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/PRP.03.06">
+    <dcterms:title xml:lang="en">Section PRP.03.06 — Person Responsible For Tribal Registry</dcterms:title>
     <oll:cite xml:lang="en">Section PRP.03.06</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|PRP|PRP.03|PRP.03.06|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -176,6 +196,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/PRP.03.06</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/PRP.03.07">
+    <dcterms:title xml:lang="en">Section PRP.03.07 — Duties Of Responsible Person</dcterms:title>
     <oll:cite xml:lang="en">Section PRP.03.07</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|PRP|PRP.03|PRP.03.07|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -183,6 +204,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/PRP.03.07</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/PRP.03.08">
+    <dcterms:title xml:lang="en">Section PRP.03.08 — Receiving And Recording Of Documents</dcterms:title>
     <oll:cite xml:lang="en">Section PRP.03.08</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|PRP|PRP.03|PRP.03.08|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -190,6 +212,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/PRP.03.08</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/PRP.03.09">
+    <dcterms:title xml:lang="en">Section PRP.03.09 — Files Maintenance</dcterms:title>
     <oll:cite xml:lang="en">Section PRP.03.09</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|PRP|PRP.03|PRP.03.09|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -197,6 +220,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/PRP.03.09</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/PRP.03.10">
+    <dcterms:title xml:lang="en">Section PRP.03.10 — Electronic Records</dcterms:title>
     <oll:cite xml:lang="en">Section PRP.03.10</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|PRP|PRP.03|PRP.03.10|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -204,6 +228,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/PRP.03.10</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/PRP.03.11">
+    <dcterms:title xml:lang="en">Section PRP.03.11 — Effective Date</dcterms:title>
     <oll:cite xml:lang="en">Section PRP.03.11</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|PRP|PRP.03|PRP.03.11|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>
@@ -211,6 +236,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/PRP.03.11</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2021-04-23-01/_date/2021-04-06/us/nsn/mohican/council/code/PRP.03.12">
+    <dcterms:title xml:lang="en">Section PRP.03.12 — Coverage, Severability, Amendments</dcterms:title>
     <oll:cite xml:lang="en">Section PRP.03.12</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|PRP|PRP.03|PRP.03.12|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>

@@ -25,6 +25,7 @@ ANALYSIS
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2021/4</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2021/4#analysis">
+    <dcterms:title xml:lang="en">ANALYSIS</dcterms:title>
     <oll:cite xml:lang="en">ANALYSIS</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2021 SMTCA 4|analysis|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -32,6 +33,7 @@ ANALYSIS
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2021/4#analysis</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2021/4#relevant-facts">
+    <dcterms:title xml:lang="en">RELEVANT FACTS</dcterms:title>
     <oll:cite xml:lang="en">RELEVANT FACTS</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2021 SMTCA 4|relevant-facts|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

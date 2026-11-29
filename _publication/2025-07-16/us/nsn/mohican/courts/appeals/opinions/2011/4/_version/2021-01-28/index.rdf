@@ -13,6 +13,7 @@ STANDARD OF REVIEW
 ANALYSIS
 </dcterms:tableOfContents>
     <dcterms:title xml:lang="en">2011 SMTCA 4 Lynne  Miller vs. Judge Robert Miller Jr.</dcterms:title>
+    <dcterms:title xml:lang="en">2011 SMTCA 4 Lynne Miller vs. Judge Robert Miller Jr.</dcterms:title>
     <rdf:type rdf:resource="https://open.law/us/ngo/oll/_ontology/v0.1/ontology.owl#DocumentVersion"/>
     <rdfs:label xml:lang="en">[2025-07-16/2021-01-28]: 2011 SMTCA 4</rdfs:label>
     <oll:cite xml:lang="en"/>
@@ -28,6 +29,7 @@ ANALYSIS
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2011/4</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2011/4#analysis">
+    <dcterms:title xml:lang="en">ANALYSIS</dcterms:title>
     <oll:cite xml:lang="en">ANALYSIS</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2011 SMTCA 4|analysis|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -35,6 +37,7 @@ ANALYSIS
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2011/4#analysis</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2011/4#background">
+    <dcterms:title xml:lang="en">BACKGROUND</dcterms:title>
     <oll:cite xml:lang="en">BACKGROUND</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2011 SMTCA 4|background|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -42,6 +45,7 @@ ANALYSIS
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2011/4#background</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2011/4#introduction">
+    <dcterms:title xml:lang="en">INTRODUCTION</dcterms:title>
     <oll:cite xml:lang="en">INTRODUCTION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2011 SMTCA 4|introduction|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -49,6 +53,7 @@ ANALYSIS
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2011/4#introduction</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2011/4#standard-of-review">
+    <dcterms:title xml:lang="en">STANDARD OF REVIEW</dcterms:title>
     <oll:cite xml:lang="en">STANDARD OF REVIEW</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2011 SMTCA 4|standard-of-review|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

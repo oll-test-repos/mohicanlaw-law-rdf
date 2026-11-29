@@ -28,6 +28,7 @@ DISCUSSION - SUBJECT MATTER JURISDICTION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2021/3</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2021/3#discussion-lay-advocates">
+    <dcterms:title xml:lang="en">DISCUSSION - LAY ADVOCATES</dcterms:title>
     <oll:cite xml:lang="en">DISCUSSION - LAY ADVOCATES</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2021 SMTCA 3|discussion-lay-advocates|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -35,6 +36,7 @@ DISCUSSION - SUBJECT MATTER JURISDICTION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2021/3#discussion-lay-advocates</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2021/3#discussion-subject-matter-jurisdiction">
+    <dcterms:title xml:lang="en">DISCUSSION - SUBJECT MATTER JURISDICTION</dcterms:title>
     <oll:cite xml:lang="en">DISCUSSION - SUBJECT MATTER JURISDICTION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2021 SMTCA 3|discussion-subject-matter-jurisdiction|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -42,6 +44,7 @@ DISCUSSION - SUBJECT MATTER JURISDICTION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2021/3#discussion-subject-matter-jurisdiction</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2021/3#issues">
+    <dcterms:title xml:lang="en">ISSUES</dcterms:title>
     <oll:cite xml:lang="en">ISSUES</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2021 SMTCA 3|issues|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -49,6 +52,7 @@ DISCUSSION - SUBJECT MATTER JURISDICTION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2021/3#issues</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2021/3#order-dismissing-appeal">
+    <dcterms:title xml:lang="en">ORDER DISMISSING APPEAL</dcterms:title>
     <oll:cite xml:lang="en">ORDER DISMISSING APPEAL</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2021 SMTCA 3|order-dismissing-appeal|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -56,6 +60,7 @@ DISCUSSION - SUBJECT MATTER JURISDICTION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2021/3#order-dismissing-appeal</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-08-13/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2021/3#relevant-facts">
+    <dcterms:title xml:lang="en">RELEVANT FACTS</dcterms:title>
     <oll:cite xml:lang="en">RELEVANT FACTS</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2021 SMTCA 3|relevant-facts|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

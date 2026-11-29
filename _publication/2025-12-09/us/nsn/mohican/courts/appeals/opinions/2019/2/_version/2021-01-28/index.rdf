@@ -31,6 +31,7 @@ VII. ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2019/2</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2019/2#conclusion">
+    <dcterms:title xml:lang="en">VI. CONCLUSION</dcterms:title>
     <oll:cite xml:lang="en">VI.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2019 SMTCA 2|conclusion|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -38,6 +39,7 @@ VII. ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2019/2#conclusion</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2019/2#facts-on-appeal">
+    <dcterms:title xml:lang="en">II. FACTS ON APPEAL</dcterms:title>
     <oll:cite xml:lang="en">II.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2019 SMTCA 2|facts-on-appeal|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -45,6 +47,7 @@ VII. ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2019/2#facts-on-appeal</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2019/2#issues-on-appeal">
+    <dcterms:title xml:lang="en">IV. ISSUES ON APPEAL</dcterms:title>
     <oll:cite xml:lang="en">IV.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2019 SMTCA 2|issues-on-appeal|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -52,6 +55,7 @@ VII. ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2019/2#issues-on-appeal</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2019/2#order">
+    <dcterms:title xml:lang="en">VII. ORDER</dcterms:title>
     <oll:cite xml:lang="en">VII.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2019 SMTCA 2|order|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -59,6 +63,7 @@ VII. ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2019/2#order</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2019/2#standard-of-review">
+    <dcterms:title xml:lang="en">III. STANDARD OF REVIEW</dcterms:title>
     <oll:cite xml:lang="en">III.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2019 SMTCA 2|standard-of-review|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -66,6 +71,7 @@ VII. ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2019/2#standard-of-review</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2019/2#summary">
+    <dcterms:title xml:lang="en">I. SUMMARY</dcterms:title>
     <oll:cite xml:lang="en">I.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2019 SMTCA 2|summary|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -73,6 +79,7 @@ VII. ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2019/2#summary</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2019/2#the-community-possesses-sovereign-immunity-which-can-be-waived-only-by-the-community-or-the-united-states">
+    <dcterms:title xml:lang="en">V. THE COMMUNITY POSSESSES SOVEREIGN IMMUNITY WHICH CAN BE WAIVED ONLY BY THE COMMUNITY OR THE UNITED STATES</dcterms:title>
     <oll:cite xml:lang="en">V.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2019 SMTCA 2|the-community-possesses-sovereign-immunity-which-can-be-waived-only-by-the-community-or-the-united-states|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -80,6 +87,7 @@ VII. ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2019/2#the-community-possesses-sovereign-immunity-which-can-be-waived-only-by-the-community-or-the-united-states</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2019/2#the-community-possesses-sovereign-immunity-which-can-be-waived-only-by-the-community-or-the-united-states/appellants-claims-for-relief-are-limited-to-back-pay-reinstatement-or-a-narrowly-tailored-non-monetary-remedy">
+    <dcterms:title xml:lang="en">D. Appellants' Claims for Relief are limited to back-pay, reinstatement, or a narrowly tailored non-monetary remedy.</dcterms:title>
     <oll:cite xml:lang="en">V., D.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2019 SMTCA 2|the-community-possesses-sovereign-immunity-which-can-be-waived-only-by-the-community-or-the-united-states|appellants-claims-for-relief-are-limited-to-back-pay-reinstatement-or-a-narrowly-tailored-non-monetary-remedy|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -87,6 +95,7 @@ VII. ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2019/2#the-community-possesses-sovereign-immunity-which-can-be-waived-only-by-the-community-or-the-united-states/appellants-claims-for-relief-are-limited-to-back-pay-reinstatement-or-a-narrowly-tailored-non-monetary-remedy</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2019/2#the-community-possesses-sovereign-immunity-which-can-be-waived-only-by-the-community-or-the-united-states/for-the-purposes-of-employment-disputes-a-valid-limited-waiver-of-sovereign-immunity-was-enacted-by-the-community">
+    <dcterms:title xml:lang="en">B. For the purposes of employment disputes a valid limited waiver of sovereign immunity was enacted by the Community.</dcterms:title>
     <oll:cite xml:lang="en">V., B.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2019 SMTCA 2|the-community-possesses-sovereign-immunity-which-can-be-waived-only-by-the-community-or-the-united-states|for-the-purposes-of-employment-disputes-a-valid-limited-waiver-of-sovereign-immunity-was-enacted-by-the-community|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -94,6 +103,7 @@ VII. ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2019/2#the-community-possesses-sovereign-immunity-which-can-be-waived-only-by-the-community-or-the-united-states/for-the-purposes-of-employment-disputes-a-valid-limited-waiver-of-sovereign-immunity-was-enacted-by-the-community</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2019/2#the-community-possesses-sovereign-immunity-which-can-be-waived-only-by-the-community-or-the-united-states/section-293-of-the-communitys-court-code-contains-a-clear-statement-of-the-communitys-immunity-and-circumstances-by-which-a-waiver-is-effective">
+    <dcterms:title xml:lang="en">A. Section 29.3 of the Community's Court Code contains a clear statement of the Community's immunity and circumstances by which a waiver is effective:</dcterms:title>
     <oll:cite xml:lang="en">V., A.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2019 SMTCA 2|the-community-possesses-sovereign-immunity-which-can-be-waived-only-by-the-community-or-the-united-states|section-293-of-the-communitys-court-code-contains-a-clear-statement-of-the-communitys-immunity-and-circumstances-by-which-a-waiver-is-effective|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -101,6 +111,7 @@ VII. ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2019/2#the-community-possesses-sovereign-immunity-which-can-be-waived-only-by-the-community-or-the-united-states/section-293-of-the-communitys-court-code-contains-a-clear-statement-of-the-communitys-immunity-and-circumstances-by-which-a-waiver-is-effective</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2019/2#the-community-possesses-sovereign-immunity-which-can-be-waived-only-by-the-community-or-the-united-states/stockbridge-munsee-precedent-and-statutory-law-limit-appellants-monetary-remedies-to-back-pay-not-to-exceed-one-year">
+    <dcterms:title xml:lang="en">C. Stockbridge-Munsee Precedent and Statutory law limit Appellant's monetary remedies to back-pay not to exceed one year.</dcterms:title>
     <oll:cite xml:lang="en">V., C.</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2019 SMTCA 2|the-community-possesses-sovereign-immunity-which-can-be-waived-only-by-the-community-or-the-united-states|stockbridge-munsee-precedent-and-statutory-law-limit-appellants-monetary-remedies-to-back-pay-not-to-exceed-one-year|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

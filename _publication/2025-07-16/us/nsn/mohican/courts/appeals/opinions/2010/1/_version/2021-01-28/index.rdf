@@ -28,6 +28,7 @@ Decision
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2010/1</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2010/1#analysis">
+    <dcterms:title xml:lang="en">Analysis</dcterms:title>
     <oll:cite xml:lang="en">Analysis</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2010 SMTCA 1|analysis|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -35,6 +36,7 @@ Decision
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2010/1#analysis</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2010/1#decision">
+    <dcterms:title xml:lang="en">Decision</dcterms:title>
     <oll:cite xml:lang="en">Decision</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2010 SMTCA 1|decision|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -42,6 +44,7 @@ Decision
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2010/1#decision</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2010/1#history">
+    <dcterms:title xml:lang="en">History</dcterms:title>
     <oll:cite xml:lang="en">History</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2010 SMTCA 1|history|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -49,6 +52,7 @@ Decision
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2010/1#history</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2010/1#issue">
+    <dcterms:title xml:lang="en">Issue</dcterms:title>
     <oll:cite xml:lang="en">Issue</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2010 SMTCA 1|issue|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

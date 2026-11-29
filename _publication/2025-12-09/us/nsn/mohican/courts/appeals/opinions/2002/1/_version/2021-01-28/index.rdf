@@ -29,6 +29,7 @@ DECISION AND ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2002/1</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2002/1#analysis">
+    <dcterms:title xml:lang="en">Analysis</dcterms:title>
     <oll:cite xml:lang="en">Analysis</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2002 SMTCA 1|analysis|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -36,6 +37,7 @@ DECISION AND ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2002/1#analysis</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2002/1#background">
+    <dcterms:title xml:lang="en">Background</dcterms:title>
     <oll:cite xml:lang="en">Background</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2002 SMTCA 1|background|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -43,6 +45,7 @@ DECISION AND ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2002/1#background</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2002/1#decision-and-order">
+    <dcterms:title xml:lang="en">DECISION AND ORDER</dcterms:title>
     <oll:cite xml:lang="en">DECISION AND ORDER</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2002 SMTCA 1|decision-and-order|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -50,6 +53,7 @@ DECISION AND ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2002/1#decision-and-order</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2002/1#issues">
+    <dcterms:title xml:lang="en">Issues</dcterms:title>
     <oll:cite xml:lang="en">Issues</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2002 SMTCA 1|issues|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -57,6 +61,7 @@ DECISION AND ORDER
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2002/1#issues</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2002/1#jurisdictional-statement">
+    <dcterms:title xml:lang="en">Jurisdictional Statement</dcterms:title>
     <oll:cite xml:lang="en">Jurisdictional Statement</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2002 SMTCA 1|jurisdictional-statement|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

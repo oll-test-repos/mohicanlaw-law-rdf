@@ -29,6 +29,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2017/2</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-10-10/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2017/2#analysis">
+    <dcterms:title xml:lang="en">ANALYSIS</dcterms:title>
     <oll:cite xml:lang="en">ANALYSIS</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2017 SMTCA 2|analysis|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -36,6 +37,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2017/2#analysis</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-10-10/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2017/2#conclusion">
+    <dcterms:title xml:lang="en">CONCLUSION</dcterms:title>
     <oll:cite xml:lang="en">CONCLUSION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2017 SMTCA 2|conclusion|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -43,6 +45,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2017/2#conclusion</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-10-10/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2017/2#introduction">
+    <dcterms:title xml:lang="en">INTRODUCTION</dcterms:title>
     <oll:cite xml:lang="en">INTRODUCTION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2017 SMTCA 2|introduction|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -50,6 +53,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2017/2#introduction</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-10-10/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2017/2#jurisdiction">
+    <dcterms:title xml:lang="en">JURISDICTION</dcterms:title>
     <oll:cite xml:lang="en">JURISDICTION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2017 SMTCA 2|jurisdiction|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -57,6 +61,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2017/2#jurisdiction</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-10-10/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2017/2#procedural-background">
+    <dcterms:title xml:lang="en">PROCEDURAL BACKGROUND</dcterms:title>
     <oll:cite xml:lang="en">PROCEDURAL BACKGROUND</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2017 SMTCA 2|procedural-background|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

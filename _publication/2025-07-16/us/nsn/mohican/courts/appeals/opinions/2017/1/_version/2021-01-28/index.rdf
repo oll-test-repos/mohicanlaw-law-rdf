@@ -31,6 +31,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2017/1</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2017/1#analysis">
+    <dcterms:title xml:lang="en">ANALYSIS</dcterms:title>
     <oll:cite xml:lang="en">ANALYSIS</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2017 SMTCA 1|analysis|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -38,6 +39,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2017/1#analysis</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2017/1#conclusion">
+    <dcterms:title xml:lang="en">CONCLUSION</dcterms:title>
     <oll:cite xml:lang="en">CONCLUSION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2017 SMTCA 1|conclusion|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -45,6 +47,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2017/1#conclusion</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2017/1#introduction">
+    <dcterms:title xml:lang="en">INTRODUCTION</dcterms:title>
     <oll:cite xml:lang="en">INTRODUCTION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2017 SMTCA 1|introduction|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -52,6 +55,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2017/1#introduction</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2017/1#issues-presented">
+    <dcterms:title xml:lang="en">ISSUES PRESENTED</dcterms:title>
     <oll:cite xml:lang="en">ISSUES PRESENTED</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2017 SMTCA 1|issues-presented|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -59,6 +63,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2017/1#issues-presented</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2017/1#jurisdiction">
+    <dcterms:title xml:lang="en">JURISDICTION</dcterms:title>
     <oll:cite xml:lang="en">JURISDICTION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2017 SMTCA 1|jurisdiction|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -66,6 +71,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2017/1#jurisdiction</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2017/1#procedural-background">
+    <dcterms:title xml:lang="en">PROCEDURAL BACKGROUND</dcterms:title>
     <oll:cite xml:lang="en">PROCEDURAL BACKGROUND</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2017 SMTCA 1|procedural-background|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -73,6 +79,7 @@ CONCLUSION
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2017/1#procedural-background</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-07-16/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2017/1#standard-of-review">
+    <dcterms:title xml:lang="en">STANDARD OF REVIEW</dcterms:title>
     <oll:cite xml:lang="en">STANDARD OF REVIEW</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2017 SMTCA 1|standard-of-review|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

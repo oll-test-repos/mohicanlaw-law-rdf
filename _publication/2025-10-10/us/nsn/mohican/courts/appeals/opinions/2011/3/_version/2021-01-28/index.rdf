@@ -26,6 +26,7 @@ Review of Facts and Findings
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2011/3</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-10-10/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2011/3#motion-for-reconsideration">
+    <dcterms:title xml:lang="en">MOTION FOR RECONSIDERATION</dcterms:title>
     <oll:cite xml:lang="en">MOTION FOR RECONSIDERATION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2011 SMTCA 3|motion-for-reconsideration|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -33,6 +34,7 @@ Review of Facts and Findings
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2011/3#motion-for-reconsideration</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-10-10/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2011/3#review-of-facts-and-findings">
+    <dcterms:title xml:lang="en">Review of Facts and Findings</dcterms:title>
     <oll:cite xml:lang="en">Review of Facts and Findings</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2011 SMTCA 3|review-of-facts-and-findings|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -40,6 +42,7 @@ Review of Facts and Findings
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2011/3#review-of-facts-and-findings</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-10-10/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2011/3#review-of-facts-and-findings/decision">
+    <dcterms:title xml:lang="en">DECISION</dcterms:title>
     <oll:cite xml:lang="en">Review of Facts and Findings, DECISION</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2011 SMTCA 3|review-of-facts-and-findings|decision|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>

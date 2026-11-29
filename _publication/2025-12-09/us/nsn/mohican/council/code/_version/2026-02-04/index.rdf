@@ -35,6 +35,7 @@ Attachments
     <oll:lastCodifiedDocument rdf:resource="https://law.mohican.com/_publication/2025-12-09/us/nsn/mohican/council/resolutions/2026/016-26"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2026-02-04/us/nsn/mohican/council/code/ENV.02">
+    <dcterms:title xml:lang="en">Chapter ENV.02 — Forest Resources Ordinance</dcterms:title>
     <oll:cite xml:lang="en">Chapter ENV.02</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -42,6 +43,7 @@ Attachments
     <oll:url xml:lang="en">/us/nsn/mohican/council/code/ENV.02</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-12-09/_date/2026-02-04/us/nsn/mohican/council/code/ENV.02.10">
+    <dcterms:title xml:lang="en">Section ENV.02.10 — Forestry Activities By Waters</dcterms:title>
     <oll:cite xml:lang="en">Section ENV.02.10</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Tribal Code|ENV|ENV.02|ENV.02.10|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>

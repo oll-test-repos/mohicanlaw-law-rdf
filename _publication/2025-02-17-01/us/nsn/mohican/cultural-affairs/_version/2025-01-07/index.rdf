@@ -14,6 +14,7 @@
     <oll:isPartOfPublication rdf:resource="https://law.mohican.com/_publication/2025-02-17-01"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-02-17-01/_date/2025-01-07/us/nsn/mohican/cultural-affairs/5">
+    <dcterms:title xml:lang="en">Article 5 Committee Member Conduct Expectations</dcterms:title>
     <oll:cite xml:lang="en">Article 5</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">Stockbridge-Munsee Council Bylaws for Cultural Affairs Committee|5|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">section</oll:ptag>

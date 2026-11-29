@@ -26,6 +26,7 @@ Discussion
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2010/4</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-10-10/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2010/4#discussion">
+    <dcterms:title xml:lang="en">Discussion</dcterms:title>
     <oll:cite xml:lang="en">Discussion</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2010 SMTCA 4|discussion|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
@@ -33,6 +34,7 @@ Discussion
     <oll:url xml:lang="en">/us/nsn/mohican/courts/appeals/opinions/2010/4#discussion</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="https://law.mohican.com/_publication/2025-10-10/_date/2021-01-28/us/nsn/mohican/courts/appeals/opinions/2010/4#order">
+    <dcterms:title xml:lang="en">Order</dcterms:title>
     <oll:cite xml:lang="en">Order</oll:cite>
     <oll:documentMaterializedPath xml:lang="en">2010 SMTCA 4|order|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
